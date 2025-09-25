@@ -1,0 +1,11 @@
+README.md
+setup.py
+mycalculator/__init__.py
+mycalculator/cli.py
+mycalculator/operations.py
+mycalculator5134.egg-info/PKG-INFO
+mycalculator5134.egg-info/SOURCES.txt
+mycalculator5134.egg-info/dependency_links.txt
+mycalculator5134.egg-info/entry_points.txt
+mycalculator5134.egg-info/top_level.txt
+tests/test_operations.py

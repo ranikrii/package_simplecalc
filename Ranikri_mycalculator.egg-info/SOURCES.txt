@@ -1,0 +1,11 @@
+README.md
+setup.py
+Ranikri_mycalculator.egg-info/PKG-INFO
+Ranikri_mycalculator.egg-info/SOURCES.txt
+Ranikri_mycalculator.egg-info/dependency_links.txt
+Ranikri_mycalculator.egg-info/entry_points.txt
+Ranikri_mycalculator.egg-info/top_level.txt
+mycalculator/__init__.py
+mycalculator/cli.py
+mycalculator/operations.py
+tests/test_operations.py
